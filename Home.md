@@ -1,9 +1,16 @@
-Welcome to the meerkat wiki!
+meerkat 是爱奇艺移动服务端团队开发的服务监控以及服务降级基础组件，主要为了解决调用外部接口的时候进行成功率，响应时间，QPS指标的监控，同时在成功率下降到预设的阈值以下的时候自动切断外部接口的调用，外部接口成功率恢复后自动恢复请求。
+
+# 主要功能
+
+* 监控：监控Java内部操作的成功率以及响应时间指标
+* 上报：log文件和Grafhite两种监控指标上报方式，支持扩展其他的上报方式
+* 熔断：（可选功能）成功率下降到预设的阈值以下触发熔断保护，暂定对外部接口的访问，成功率恢复以后自动恢复访问
+
+# 为什么要进行监控和熔断
+
+在我们的Java服务中，经常会调用外部的一些接口进行数据的获取操作，当这些外部接口的成功率比较低的时候会直接影响到服务本身的成功率，因此我们添加了对外部接口调用的成功率和响应时间监控，这样可以在造成大量用户影响之前预先发现并解决问题。同时，对于接口中的非关键数据，我们采取了更具成功率判断进行触发熔断的方式，当成功率下降到预定的阀值以下的时候自动停止对这个外部接口的访问以便保证关键数据能够正常提供，当成功率恢复以后自动恢复请求。
 
 
-* [基本使用](https://github.com/qiyimbd/meerkat/wiki/基本使用)
-* [进阶功能](https://github.com/qiyimbd/meerkat/wiki/进阶功能)
-  * [进阶功能](https://github.com/qiyimbd/meerkat/wiki/开启熔断)
-  * [上报监控](https://github.com/qiyimbd/meerkat/wiki/上报监控)
-  * [自定义监控上报](https://github.com/qiyimbd/meerkat/wiki/自定义监控上报)
-  * [多实例监控](https://github.com/qiyimbd/meerkat/wiki/多实例监控)
+# 联系我们
+
+![](https://github.com/qiyimbd/meerkat/blob/master/wechat.png)
