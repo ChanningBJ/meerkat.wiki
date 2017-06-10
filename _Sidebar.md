@@ -1,3 +1,4 @@
+* [简介](https://github.com/qiyimbd/meerkat/wiki)
 * [基本使用](https://github.com/qiyimbd/meerkat/wiki/基本使用)
 * 进阶功能
   * [开启熔断并配置阀值和持续时间](https://github.com/qiyimbd/meerkat/wiki/开启熔断并配置阀值和持续时间)
