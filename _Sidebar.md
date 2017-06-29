@@ -5,3 +5,4 @@
   * [监控指标上报Graphite](https://github.com/qiyimbd/meerkat/wiki/监控指标上报Graphite)
   * [自定义监控上报](https://github.com/qiyimbd/meerkat/wiki/自定义监控上报)
   * [多实例监控](https://github.com/qiyimbd/meerkat/wiki/多实例监控)
+  * [单独使用监控功能](https://github.com/qiyimbd/meerkat/wiki/单独使用监控功能)
