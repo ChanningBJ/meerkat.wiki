@@ -47,7 +47,7 @@ MeterCenter.INSTANCE
 # 查看统计结果
 
 
-统计结果会以熔断命令类名为进行分组。例如前面我们定义的 GetPlayCountCommand 类,package name 是 com.qiyi.mbd.test，那么在日志中的输出将会是这个样子：
+统计结果会以熔断命令类名为进行分组。例如前面我们定义的 GetPlayCountCommand 类,package name 是 com.test，那么在日志中的输出将会是这个样子：
 
 ```
 type=GAUGE, name=com.test.GetPlayCountCommand.normal-rate, value=0.0
